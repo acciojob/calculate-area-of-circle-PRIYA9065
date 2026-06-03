@@ -4,7 +4,7 @@
      // write you code here and display the result to the user
      let Area = 3.14 * radius * radius;
 	 //console.log(Area);
-	 alert(Area.toFixed(2));
+	 alert("Area of the cicle with radius " + radius + " " + Area.toFixed(2));
 	 
 	 
 }
